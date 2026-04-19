@@ -1,16 +1,90 @@
-# React + Vite
+# 🛒 CartHub (Shopping Cart App)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern shopping cart application built using React, Context API, and Tailwind CSS.
+This project allows users to browse products, add them to the cart, and view total pricing dynamically.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🛍️ Fetch products from Fake Store API
+* ➕ Add items to cart
+* 🛒 Cart icon with dynamic item count
+* 📄 Separate cart page with product list
+* 💰 Total price calculation
+* ⚡ Fast and responsive UI using Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Context API (State Management)
+* Tailwind CSS
+* React Router DOM
+* Fake Store API
+
+---
+
+## 📸 Screenshots
+
+<img width="1871" height="1016" alt="Screenshot 2026-04-19 155614" src="https://github.com/user-attachments/assets/75093ccc-92b2-4844-af92-90882a46645f" />
+
+<img width="1919" height="909" alt="Screenshot 2026-04-19 155637" src="https://github.com/user-attachments/assets/0ff469c9-894d-4155-abc7-94114571b63b" />
+
+
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/cart-hub.git
+```
+
+2. Navigate to project folder
+
+```bash
+cd cart-hub
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 API Used
+
+Fake Store API: https://fakestoreapi.com/products
+
+---
+
+## 🎯 Future Improvements
+
+* 🧮 Quantity increase/decrease
+* ❌ Remove items from cart
+* 🔍 Search and filter products
+* 💳 Checkout system
+
+---
+
+## 🙌 Author
+
+Developed by Sarafraj Ahmad
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!

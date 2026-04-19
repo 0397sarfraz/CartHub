@@ -73,7 +73,6 @@ Fake Store API: https://fakestoreapi.com/products
 ## 🎯 Future Improvements
 
 * 🧮 Quantity increase/decrease
-* ❌ Remove items from cart
 * 🔍 Search and filter products
 * 💳 Checkout system
 
